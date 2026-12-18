@@ -1,0 +1,12 @@
+config/config.php
+storage/installed.lock
+storage/vapid.json
+
+storage/uploads/*
+storage/logs/*
+!storage/*/.gitkeep
+
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
