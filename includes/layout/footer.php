@@ -1,0 +1,3 @@
+<footer class="w site-foot">
+<p class="tag" style="margin:0"><?= e(situs('footer_catatan')) ?> · <a href="<?= url('tentang.php') ?>">Tentang &amp; Batasan</a> · <a href="<?= url('cara-kerja.php') ?>">Cara Kerja</a> · <a href="<?= url('verifikasi.php') ?>">Verifikasi</a> · <a href="<?= url('aspirasi.php') ?>">Aspirasi Publik</a> · <a href="<?= url('data-terbuka.php') ?>">Data Terbuka</a> · <a href="<?= url('privasi.php') ?>">Kebijakan Privasi</a> · <a href="<?= url('syarat.php') ?>">Ketentuan</a> · <?php if (!empty($_COOKIE['mandat_s'])): ?><a href="<?= url('dasbor.php') ?>">Dasbor petugas</a><?php else: ?><a href="<?= url('login.php') ?>">Masuk petugas</a><?php endif; ?></p>
+</footer>
