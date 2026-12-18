@@ -1,0 +1,14 @@
+
+ErrorDocument 403 /403.php
+ErrorDocument 404 /404.php
+ErrorDocument 500 /500.php
+
+Options -Indexes -MultiViews
+
+<FilesMatch "^\.|\.(sql|md|log|sample\.php|bak|old|orig|ini|json)$">
+  Require all denied
+</FilesMatch>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+</IfModule>

@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /operator/
+Disallow: /pimpinan/
+Disallow: /install/
+Disallow: /login.php
+Disallow: /keluar.php
