@@ -1,0 +1,712 @@
+{
+  "situs": {
+    "jenis_wilayah": "Kabupaten",
+    "kabupaten": "Temanggung",
+    "lembaga": "DPRD Kabupaten Temanggung",
+    "sekretariat": "Sekretariat DPRD Kabupaten Temanggung",
+    "alamat": "",
+    "telepon": "",
+    "surel": "",
+    "situs_resmi": "",
+    "jdih_url": "https://jdihdprd.temanggungkab.go.id/frontend",
+    "jam_layanan": "",
+    "zona_waktu": "WIB",
+    "tz_iana": "Asia/Jakarta",
+    "awalan_resi": "MND",
+    "sla_hari": "7",
+    "retensi": "Selama diperlukan untuk tindak lanjut dan audit, sesuai kebijakan sekretariat",
+    "dasar_hukum": "UU 17/2014 beserta perubahannya",
+    "nama_tim": "",
+    "kontak_tim": "",
+    "kicker_beranda": "Kanal aspirasi warga",
+    "footer_catatan": "MANDAT · Manajemen Aspirasi, Radar Dapil, dan Transparansi"
+  },
+  "dapil": [
+    {
+      "nomor": 1,
+      "nama": "Dapil 1",
+      "kursi": 9,
+      "kecamatan": [
+        "Temanggung",
+        "Tembarak",
+        "Selopampang",
+        "Tlogomulyo"
+      ]
+    },
+    {
+      "nomor": 2,
+      "nama": "Dapil 2",
+      "kursi": 9,
+      "kecamatan": [
+        "Parakan",
+        "Bulu",
+        "Bansari",
+        "Kledung"
+      ]
+    },
+    {
+      "nomor": 3,
+      "nama": "Dapil 3",
+      "kursi": 6,
+      "kecamatan": [
+        "Candiroto",
+        "Bejen",
+        "Tretep",
+        "Wonoboyo"
+      ]
+    },
+    {
+      "nomor": 4,
+      "nama": "Dapil 4",
+      "kursi": 7,
+      "kecamatan": [
+        "Ngadirejo",
+        "Jumo",
+        "Gemawang"
+      ]
+    },
+    {
+      "nomor": 5,
+      "nama": "Dapil 5",
+      "kursi": 6,
+      "kecamatan": [
+        "Kedu",
+        "Kandangan"
+      ]
+    },
+    {
+      "nomor": 6,
+      "nama": "Dapil 6",
+      "kursi": 8,
+      "kecamatan": [
+        "Kranggan",
+        "Pringsurat",
+        "Kaloran"
+      ]
+    }
+  ],
+  "komisi": [
+    {
+      "kode": "A",
+      "nama": "Komisi A",
+      "bidang": "Pemerintahan dan hukum"
+    },
+    {
+      "kode": "B",
+      "nama": "Komisi B",
+      "bidang": "Perekonomian dan pembangunan"
+    },
+    {
+      "kode": "C",
+      "nama": "Komisi C",
+      "bidang": "Keuangan dan anggaran"
+    },
+    {
+      "kode": "D",
+      "nama": "Komisi D",
+      "bidang": "Kesejahteraan rakyat"
+    }
+  ],
+  "kategori": [
+    {
+      "nama": "Layanan administrasi, perizinan",
+      "komisi": "A"
+    },
+    {
+      "nama": "Jalan, jembatan, drainase",
+      "komisi": "B"
+    },
+    {
+      "nama": "Pertanian, irigasi, UMKM",
+      "komisi": "B"
+    },
+    {
+      "nama": "Pajak, retribusi, anggaran daerah",
+      "komisi": "C"
+    },
+    {
+      "nama": "Pendidikan, kesehatan, sosial",
+      "komisi": "D"
+    }
+  ],
+  "anggota": [
+    {
+      "nama": "Wakil Contoh 1",
+      "dapil": 1,
+      "komisi": "C",
+      "fraksi": "Partai Contoh A",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 2",
+      "dapil": 1,
+      "komisi": "C",
+      "fraksi": "Partai Contoh B",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 3",
+      "dapil": 1,
+      "komisi": "A",
+      "fraksi": "Partai Contoh C",
+      "jabatan": "Sekretaris Komisi A",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 4",
+      "dapil": 1,
+      "komisi": "D",
+      "fraksi": "Partai Contoh D",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 5",
+      "dapil": 1,
+      "komisi": "A",
+      "fraksi": "Partai Contoh E",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 6",
+      "dapil": 1,
+      "komisi": "B",
+      "fraksi": "Partai Contoh F",
+      "jabatan": "Anggota",
+      "aktif": 0
+    },
+    {
+      "nama": "Wakil Contoh 7",
+      "dapil": 1,
+      "komisi": "C",
+      "fraksi": "Partai Contoh E",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 8",
+      "dapil": 1,
+      "komisi": "A",
+      "fraksi": "Partai Contoh G",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 9",
+      "dapil": 1,
+      "komisi": "A",
+      "fraksi": "Partai Contoh H",
+      "jabatan": "Wakil Ketua Komisi A",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 10",
+      "dapil": 1,
+      "komisi": "B",
+      "fraksi": "Partai Contoh F",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 11",
+      "dapil": 2,
+      "komisi": "B",
+      "fraksi": "Partai Contoh A",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 12",
+      "dapil": 2,
+      "komisi": "A",
+      "fraksi": "Partai Contoh B",
+      "jabatan": "Ketua Komisi A",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 13",
+      "dapil": 2,
+      "komisi": "C",
+      "fraksi": "Partai Contoh E",
+      "jabatan": "Sekretaris Komisi C",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 14",
+      "dapil": 2,
+      "komisi": "D",
+      "fraksi": "Partai Contoh F",
+      "jabatan": "Ketua Komisi D",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 15",
+      "dapil": 2,
+      "komisi": "D",
+      "fraksi": "Partai Contoh F",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 16",
+      "dapil": 2,
+      "komisi": "B",
+      "fraksi": "Partai Contoh I",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 17",
+      "dapil": 2,
+      "komisi": "D",
+      "fraksi": "Partai Contoh A",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 18",
+      "dapil": 2,
+      "komisi": "B",
+      "fraksi": "Partai Contoh G",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 19",
+      "dapil": 2,
+      "komisi": "D",
+      "fraksi": "Partai Contoh B",
+      "jabatan": "Wakil Ketua Komisi D",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 20",
+      "dapil": 3,
+      "komisi": "C",
+      "fraksi": "Partai Contoh H",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 21",
+      "dapil": 3,
+      "komisi": "A",
+      "fraksi": "Partai Contoh F",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 22",
+      "dapil": 3,
+      "komisi": "B",
+      "fraksi": "Partai Contoh B",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 23",
+      "dapil": 3,
+      "komisi": "B",
+      "fraksi": "Partai Contoh C",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 24",
+      "dapil": 3,
+      "komisi": "A",
+      "fraksi": "Partai Contoh A",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 25",
+      "dapil": 3,
+      "komisi": "B",
+      "fraksi": "Partai Contoh E",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 26",
+      "dapil": 4,
+      "komisi": "B",
+      "fraksi": "Partai Contoh E",
+      "jabatan": "Ketua Komisi B",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 27",
+      "dapil": 4,
+      "komisi": "D",
+      "fraksi": "Partai Contoh A",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 28",
+      "dapil": 4,
+      "komisi": "A",
+      "fraksi": "Partai Contoh J",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 29",
+      "dapil": 4,
+      "komisi": "B",
+      "fraksi": "Partai Contoh H",
+      "jabatan": "Sekretaris Komisi B",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 30",
+      "dapil": 4,
+      "komisi": "C",
+      "fraksi": "Partai Contoh F",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 31",
+      "dapil": 4,
+      "komisi": "C",
+      "fraksi": "Partai Contoh G",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 32",
+      "dapil": 4,
+      "komisi": "D",
+      "fraksi": "Partai Contoh B",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 33",
+      "dapil": 5,
+      "komisi": "C",
+      "fraksi": "Partai Contoh J",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 34",
+      "dapil": 5,
+      "komisi": "B",
+      "fraksi": "Partai Contoh A",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 35",
+      "dapil": 5,
+      "komisi": "C",
+      "fraksi": "Partai Contoh G",
+      "jabatan": "Wakil Ketua Komisi C",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 36",
+      "dapil": 5,
+      "komisi": "A",
+      "fraksi": "Partai Contoh F",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 37",
+      "dapil": 5,
+      "komisi": "B",
+      "fraksi": "Partai Contoh E",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 38",
+      "dapil": 5,
+      "komisi": "A",
+      "fraksi": "Partai Contoh B",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 39",
+      "dapil": 6,
+      "komisi": "B",
+      "fraksi": "Partai Contoh B",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 40",
+      "dapil": 6,
+      "komisi": "C",
+      "fraksi": "Partai Contoh F",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 41",
+      "dapil": 6,
+      "komisi": "B",
+      "fraksi": "Partai Contoh F",
+      "jabatan": "Wakil Ketua Komisi B",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 42",
+      "dapil": 6,
+      "komisi": "C",
+      "fraksi": "Partai Contoh A",
+      "jabatan": "Ketua Komisi C",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 43",
+      "dapil": 6,
+      "komisi": "D",
+      "fraksi": "Partai Contoh G",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 44",
+      "dapil": 6,
+      "komisi": "D",
+      "fraksi": "Partai Contoh E",
+      "jabatan": "Anggota",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 45",
+      "dapil": 6,
+      "komisi": "D",
+      "fraksi": "Partai Contoh J",
+      "jabatan": "Sekretaris Komisi D",
+      "aktif": 1
+    },
+    {
+      "nama": "Wakil Contoh 46",
+      "dapil": 6,
+      "komisi": "D",
+      "fraksi": "Partai Contoh H",
+      "jabatan": "Anggota",
+      "aktif": 1
+    }
+  ],
+  "aspirasi_publik": [
+    {
+      "resi": "MND-CES7N7UP",
+      "judul": "Antrean layanan KTP panjang [Simulasi]",
+      "kecamatan": "Kedu",
+      "kategori": "Layanan administrasi, perizinan",
+      "status": "Diterima",
+      "tanggal": "2026-12-17"
+    },
+    {
+      "resi": "MND-HT6ACSHR",
+      "judul": "Izin usaha menunggu lama [Simulasi]",
+      "kecamatan": "Bulu",
+      "kategori": "Layanan administrasi, perizinan",
+      "status": "Selesai",
+      "tanggal": "2026-12-16"
+    },
+    {
+      "resi": "MND-9RXKG2L6",
+      "judul": "Saluran irigasi tersumbat [Simulasi]",
+      "kecamatan": "Kedu",
+      "kategori": "Pertanian, irigasi, UMKM",
+      "status": "Diterima",
+      "tanggal": "2026-12-14"
+    },
+    {
+      "resi": "MND-X2BK3PBM",
+      "judul": "Antrean layanan KTP panjang [Simulasi]",
+      "kecamatan": "Kandangan",
+      "kategori": "Layanan administrasi, perizinan",
+      "status": "Dialihkan ke OPD",
+      "tanggal": "2026-12-14"
+    },
+    {
+      "resi": "MND-CW58L4ZR",
+      "judul": "Saluran irigasi tersumbat [Simulasi]",
+      "kecamatan": "Temanggung",
+      "kategori": "Pertanian, irigasi, UMKM",
+      "status": "Diterima",
+      "tanggal": "2026-12-10"
+    },
+    {
+      "resi": "MND-5RLFXHR8",
+      "judul": "Beasiswa belum cair [Simulasi]",
+      "kecamatan": "Bulu",
+      "kategori": "Pendidikan, kesehatan, sosial",
+      "status": "Dialihkan ke OPD",
+      "tanggal": "2026-12-09"
+    },
+    {
+      "resi": "MND-ERU54VDU",
+      "judul": "Embung desa mengering [Simulasi]",
+      "kecamatan": "Kedu",
+      "kategori": "Pertanian, irigasi, UMKM",
+      "status": "Diterima",
+      "tanggal": "2026-12-05"
+    },
+    {
+      "resi": "MND-P5WQ5ZQV",
+      "judul": "Antrean layanan KTP panjang [Simulasi]",
+      "kecamatan": "Ngadirejo",
+      "kategori": "Layanan administrasi, perizinan",
+      "status": "Selesai",
+      "tanggal": "2026-12-05"
+    },
+    {
+      "resi": "MND-4T8MVSFQ",
+      "judul": "Jalan desa berlubang [Simulasi]",
+      "kecamatan": "Kedu",
+      "kategori": "Jalan, jembatan, drainase",
+      "status": "Dialihkan ke OPD",
+      "tanggal": "2026-11-25"
+    },
+    {
+      "resi": "MND-4FTNZKFM",
+      "judul": "Jalan desa berlubang [Simulasi]",
+      "kecamatan": "Kandangan",
+      "kategori": "Jalan, jembatan, drainase",
+      "status": "Selesai",
+      "tanggal": "2026-11-20"
+    },
+    {
+      "resi": "MND-4K7B6QNA",
+      "judul": "Saluran irigasi tersumbat [Simulasi]",
+      "kecamatan": "Parakan",
+      "kategori": "Pertanian, irigasi, UMKM",
+      "status": "Dibahas rapat",
+      "tanggal": "2026-11-17"
+    },
+    {
+      "resi": "MND-BLQAQD6F",
+      "judul": "Ambulans desa tidak beroperasi [Simulasi]",
+      "kecamatan": "Temanggung",
+      "kategori": "Pendidikan, kesehatan, sosial",
+      "status": "Diterima",
+      "tanggal": "2026-11-16"
+    },
+    {
+      "resi": "MND-3F9T1XZB",
+      "judul": "Lampu jalan padam di sekitar pasar [Simulasi]",
+      "kecamatan": "Temanggung",
+      "kategori": "Jalan, jembatan, drainase",
+      "status": "Selesai",
+      "tanggal": "2026-11-15"
+    },
+    {
+      "resi": "MND-6H1R7YCD",
+      "judul": "Jembatan kecil retak [Simulasi]",
+      "kecamatan": "Parakan",
+      "kategori": "Jalan, jembatan, drainase",
+      "status": "Diterima",
+      "tanggal": "2026-11-14"
+    },
+    {
+      "resi": "MND-2VC93YPL",
+      "judul": "Jembatan kecil retak [Simulasi]",
+      "kecamatan": "Parakan",
+      "kategori": "Jalan, jembatan, drainase",
+      "status": "Dibahas rapat",
+      "tanggal": "2026-11-14"
+    },
+    {
+      "resi": "MND-8D2P5WLE",
+      "judul": "Jalan desa berlubang [Simulasi]",
+      "kecamatan": "Temanggung",
+      "kategori": "Jalan, jembatan, drainase",
+      "status": "Diverifikasi Komisi",
+      "tanggal": "2026-11-08"
+    },
+    {
+      "resi": "MND-74UW4YVT",
+      "judul": "Saluran irigasi tersumbat [Simulasi]",
+      "kecamatan": "Temanggung",
+      "kategori": "Pertanian, irigasi, UMKM",
+      "status": "Diverifikasi Komisi",
+      "tanggal": "2026-11-02"
+    },
+    {
+      "resi": "MND-8UDCGWBJ",
+      "judul": "Beasiswa belum cair [Simulasi]",
+      "kecamatan": "Temanggung",
+      "kategori": "Pendidikan, kesehatan, sosial",
+      "status": "Diterima",
+      "tanggal": "2026-10-28"
+    },
+    {
+      "resi": "MND-BGF94B5Y",
+      "judul": "Embung desa mengering [Simulasi]",
+      "kecamatan": "Bulu",
+      "kategori": "Pertanian, irigasi, UMKM",
+      "status": "Diterima",
+      "tanggal": "2026-10-26"
+    },
+    {
+      "resi": "MND-UFLCHMBJ",
+      "judul": "Pelatihan UMKM belum merata [Simulasi]",
+      "kecamatan": "Candiroto",
+      "kategori": "Pertanian, irigasi, UMKM",
+      "status": "Selesai",
+      "tanggal": "2026-10-24"
+    },
+    {
+      "resi": "MND-ZMPZZUWF",
+      "judul": "Atap sekolah bocor [Simulasi]",
+      "kecamatan": "Bulu",
+      "kategori": "Pendidikan, kesehatan, sosial",
+      "status": "Dialihkan ke OPD",
+      "tanggal": "2026-10-23"
+    },
+    {
+      "resi": "MND-TXGZUV7P",
+      "judul": "Jembatan kecil retak [Simulasi]",
+      "kecamatan": "Temanggung",
+      "kategori": "Jalan, jembatan, drainase",
+      "status": "Diverifikasi Komisi",
+      "tanggal": "2026-10-20"
+    },
+    {
+      "resi": "MND-RSG4LA6X",
+      "judul": "Lampu jalan padam di sekitar pasar [Simulasi]",
+      "kecamatan": "Kandangan",
+      "kategori": "Jalan, jembatan, drainase",
+      "status": "Dialihkan ke OPD",
+      "tanggal": "2026-10-20"
+    },
+    {
+      "resi": "MND-8STF2PSK",
+      "judul": "Ambulans desa tidak beroperasi [Simulasi]",
+      "kecamatan": "Candiroto",
+      "kategori": "Pendidikan, kesehatan, sosial",
+      "status": "Dibahas rapat",
+      "tanggal": "2026-10-20"
+    },
+    {
+      "resi": "MND-6LMMWNHF",
+      "judul": "Izin usaha menunggu lama [Simulasi]",
+      "kecamatan": "Kedu",
+      "kategori": "Layanan administrasi, perizinan",
+      "status": "Dialihkan ke OPD",
+      "tanggal": "2026-10-19"
+    },
+    {
+      "resi": "MND-FBV52YJN",
+      "judul": "Jembatan kecil retak [Simulasi]",
+      "kecamatan": "Temanggung",
+      "kategori": "Jalan, jembatan, drainase",
+      "status": "Dialihkan ke OPD",
+      "tanggal": "2026-10-08"
+    }
+  ]
+}
