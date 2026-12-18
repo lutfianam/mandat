@@ -1,0 +1,13 @@
+.langkah{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:l}
+.langkah li{position:relative;display:grid;grid-template-columns:56px 1fr;gap:16px;align-items:start;background:var(--kartu);border:1px solid var(--garis);border-radius:16px;padding:16px 18px;counter-increment:l}
+.langkah li:before{content:counter(l);display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--tinta-bg);color:#fff;font-weight:800;font-size:20px}
+.langkah li:not(:last-child):after{content:"";position:absolute;left:39px;bottom:-14px;height:14px;border-left:3px dotted var(--biru-radar)}
+.langkah h3{margin:0 0 4px;font-size:19px;color:var(--tinta)}
+.langkah p{margin:0;color:var(--teks-2)}
+.langkah .ic{vertical-align:-4px;margin-right:6px}
+.lindung{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.lindung .card h3{margin:0 0 6px;font-size:17px;color:var(--tinta)}
+.lindung .card p{margin:0;color:var(--teks-2);font-size:15px}
+.rantai-gbr{width:100%;max-width:760px;height:auto}
+.dampak{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:760px){.dampak{grid-template-columns:1fr}.langkah li{grid-template-columns:44px 1fr;gap:12px}.langkah li:not(:last-child):after{left:33px}}

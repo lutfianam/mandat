@@ -1,0 +1,48 @@
+@keyframes naik{from{opacity:0;transform:translateY(16px)}}
+@keyframes turun{from{opacity:0;transform:translateY(-10px)}}
+@keyframes geser{from{opacity:0;transform:translateX(-14px)}}
+@keyframes muncul{from{opacity:0;transform:scale(.94)}}
+:root{--ease:cubic-bezier(.2,.7,.2,1)}
+
+.bar{animation:turun .45s var(--ease) backwards}
+.nv a{animation:turun .45s var(--ease) backwards}
+.nv a:nth-child(1){animation-delay:.05s}.nv a:nth-child(2){animation-delay:.1s}.nv a:nth-child(3){animation-delay:.15s}
+.nv a:nth-child(4){animation-delay:.2s}.nv a:nth-child(5){animation-delay:.25s}.nv a:nth-child(6){animation-delay:.3s}
+
+.m>main>*,.m>section{animation:naik .6s var(--ease) backwards}
+.m>main>*:nth-child(1),.m>section:nth-of-type(1){animation-delay:.05s}
+.m>main>*:nth-child(2),.m>section:nth-of-type(2){animation-delay:.12s}
+.m>main>*:nth-child(3),.m>section:nth-of-type(3){animation-delay:.19s}
+.m>main>*:nth-child(4){animation-delay:.26s}
+.m>main>*:nth-child(5){animation-delay:.33s}
+.m>main>*:nth-child(n+6){animation-delay:.4s}
+
+.g2>*,.g3>*,aside>*{animation:naik .6s var(--ease) backwards}
+.g2>*:nth-child(1),.g3>*:nth-child(1),aside>*:nth-child(1){animation-delay:.2s}
+.g2>*:nth-child(2),.g3>*:nth-child(2),aside>*:nth-child(2){animation-delay:.3s}
+.g3>*:nth-child(3),.g2>*:nth-child(3){animation-delay:.4s}
+.g2>*:nth-child(n+4){animation-delay:.5s}
+
+.tl li{animation:geser .5s var(--ease) backwards}
+.tl li:nth-child(1){animation-delay:.3s}.tl li:nth-child(2){animation-delay:.4s}.tl li:nth-child(3){animation-delay:.5s}
+.tl li:nth-child(4){animation-delay:.6s}.tl li:nth-child(5){animation-delay:.7s}
+tbody tr{animation:geser .45s var(--ease) backwards}
+tbody tr:nth-child(1){animation-delay:.3s}tbody tr:nth-child(2){animation-delay:.38s}
+tbody tr:nth-child(3){animation-delay:.46s}tbody tr:nth-child(n+4){animation-delay:.54s}
+details{animation:naik .5s var(--ease) backwards}
+details:nth-of-type(1){animation-delay:.15s}details:nth-of-type(2){animation-delay:.22s}details:nth-of-type(3){animation-delay:.29s}
+details:nth-of-type(4){animation-delay:.36s}details:nth-of-type(5){animation-delay:.43s}
+.chip{animation:muncul .45s var(--ease) backwards}
+.chip:nth-child(1){animation-delay:.45s}.chip:nth-child(2){animation-delay:.52s}.chip:nth-child(3){animation-delay:.59s}
+.page-beranda figure{animation:muncul .8s var(--ease) .2s backwards}
+.bub.baru,.lamp-item{animation:muncul .35s var(--ease) backwards}
+.st{animation:muncul .5s var(--ease) .5s backwards}
+
+@media(hover:hover){
+.card{transition:transform .2s var(--ease),box-shadow .2s}
+.card:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(15,41,66,.1)}
+}
+
+@media(prefers-reduced-motion:reduce){
+*,*:before,*:after{animation:none!important;transition:none!important}
+}

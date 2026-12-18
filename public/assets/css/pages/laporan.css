@@ -1,0 +1,13 @@
+body.page-laporan{background:var(--lembut-2);padding:24px 0}
+body.page-laporan .m{background:transparent}
+.d{width:794px;max-width:100%;margin:0 auto;background:var(--kartu);color:#0F172A;padding:48px;font:14px/1.5 'Plus Jakarta Sans',sans-serif;box-shadow:0 1px 4px rgba(15,41,66,.2)}
+.d h2{margin:22px 0 8px;font-size:15px;color:var(--tinta)}
+.d table{width:100%;border-collapse:collapse;font-size:12px}
+.d th,.d td{border:1px solid var(--garis);padding:6px 8px;text-align:left;vertical-align:top}
+.d th{background:var(--lembut)}
+.qr{width:96px;height:96px;border:5px solid var(--tinta);background:repeating-linear-gradient(45deg,#0F2942 0 5px,#fff 5px 10px)}
+@media print{
+@page{size:A4;margin:0}
+body.page-laporan{background:var(--kartu);padding:0}
+.d{box-shadow:none;margin:0}
+}

@@ -1,0 +1,12 @@
+.page-beranda .btn{padding:0 24px}
+.page-beranda .card{padding:28px}
+.page-beranda .tag{margin:0}
+.page-beranda label{margin:0}
+.page-beranda .m a:not(.btn):hover{text-decoration:underline}
+.chip{border:1px solid var(--garis);border-radius:99px;padding:6px 14px;font-size:14px;font-weight:600;color:var(--tinta);background:var(--kartu)}
+@media(max-width:760px){
+.page-beranda h1{font-size:36px!important}
+.page-beranda .card{padding:20px}
+.page-beranda .cta{flex-direction:column}
+.page-beranda .cta .btn{width:100%}
+}

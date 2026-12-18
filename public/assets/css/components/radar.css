@@ -1,0 +1,12 @@
+@keyframes sw{
+to{transform:rotate(360deg)}
+}
+@keyframes pg{
+0%{r:14;opacity:.9}
+100%{r:36;opacity:0}
+}
+.sw{transform-origin:200px 200px;animation:sw 6s linear infinite}
+.pg{animation:pg 2s ease-out infinite}
+@media(prefers-reduced-motion:reduce){
+.sw,.pg{animation:none}
+}

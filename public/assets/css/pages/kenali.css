@@ -1,0 +1,3 @@
+details{background:var(--kartu);border:1px solid var(--garis);border-radius:14px;padding:4px 20px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:800;font-size:18px;color:var(--tinta);min-height:52px;display:flex;align-items:center}
+.sg{background:var(--lembut);border-left:4px solid var(--biru-radar);padding:10px 14px;margin:0 0 16px;border-radius:6px}

@@ -1,0 +1,19 @@
+.nonaktif td{opacity:.55}
+.nonaktif td[data-l="Aksi"]{opacity:1}
+.aksi-dlg{border:2px solid var(--tinta);border-radius:16px;padding:0;max-width:min(92vw,460px);font-family:'Plus Jakarta Sans',sans-serif;color:var(--teks)}
+.aksi-dlg::backdrop{background:rgba(11,31,51,.6)}
+.aksi-dlg form{padding:20px}
+.aksi-dlg h2{margin:0 0 8px;font-size:20px;color:var(--tinta)}
+.aksi-dlg p{margin:0 0 12px;color:var(--teks-2)}
+.aksi-dlg label{display:block;font-weight:700;margin:8px 0 6px}
+.aksi-dlg textarea{width:100%;font:inherit;border:2px solid var(--tinta);border-radius:10px;padding:10px}
+.aksi-dlg .tombol{display:flex;gap:8px;justify-content:flex-end;margin-top:16px}
+.toast{font-family:'Plus Jakarta Sans',sans-serif;position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:50;max-width:min(92vw,520px);background:var(--tinta-bg);color:#fff;padding:12px 18px;border-radius:12px;font-weight:700;font-size:15px;box-shadow:0 8px 24px rgba(11,31,51,.3);animation:naik .3s var(--ease,ease)}
+@media(max-width:760px){.toast{bottom:92px}}
+.lamp-fig{margin:0;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.lamp-fig .btn{min-height:36px;padding:0 10px;font-size:13px;color:var(--bata);border-color:#FECDD3}
+.lamp-buang{display:flex;align-items:center;justify-content:center;text-align:center;width:96px;height:96px;border:2px dashed var(--garis);border-radius:8px;background:var(--lembut);color:var(--teks-2);font-size:12px;padding:6px}
+.kuat{display:block;margin:6px 0 0;font-size:14px;font-weight:700}
+.kuat.lemah{color:#9F1239}.kuat.sedang{color:#92400E}.kuat.kuat-ok{color:#14532D}
+.mod{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.btn.bahaya{color:var(--bata);border-color:var(--bata)}

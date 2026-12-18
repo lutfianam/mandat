@@ -1,0 +1,11 @@
+.ins-langkah{display:flex;gap:8px;list-style:none;margin:0 0 20px;padding:0;flex-wrap:wrap}
+.ins-langkah li{display:flex;align-items:center;gap:8px;padding:8px 14px;border:2px solid var(--garis);border-radius:99px;font-weight:700;font-size:14px;color:var(--teks-2);background:var(--kartu)}
+.ins-langkah li.on{border-color:var(--tinta-bor);background:var(--tinta-bg);color:#fff}
+.ins-langkah li.ok{border-color:#15803D;color:#14532D;background:#DCFCE7}
+.ins-syarat{list-style:none;margin:0;padding:0}
+.ins-syarat li{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--garis)}
+.ins-syarat .mo{font-size:13px;color:var(--teks-2)}
+.ins-galat{background:#FEE2E2;color:#7F1D1D;border-radius:10px;padding:12px 14px;margin:0 0 16px}
+.ins-galat ul{margin:6px 0 0;padding-left:20px}
+fieldset{border:0;margin:20px 0 0;padding:0}
+legend{font-weight:800;font-size:18px;color:var(--tinta);padding:0}

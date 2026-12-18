@@ -1,0 +1,9 @@
+.vf-status{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:12px;font-weight:800;font-size:20px}
+.vf-status.ok{background:#DCFCE7;color:#14532D}
+.vf-status.er{background:#FEE2E2;color:#7F1D1D}
+#vf-tabel .mo{font-size:12px;word-break:break-all}
+#vf-tabel tr.rusak td{background:#FEF2F2}
+#vf-tabel tr.rusak td:first-child{box-shadow:inset 4px 0 0 var(--bata)}
+.cek-ok{color:#15803D;font-weight:800}
+.cek-er{color:var(--bata);font-weight:800}
+.cek-belum{color:var(--teks-2);font-weight:600}

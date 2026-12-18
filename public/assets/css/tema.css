@@ -1,0 +1,46 @@
+
+@media screen and (prefers-color-scheme: dark) {
+  html:not([data-tema="terang"]) {
+    --kertas:#0B1220; --kartu:#121D31; --lembut:#18263D; --lembut-2:#22334F;
+    --teks:#E6EDF5; --teks-2:#AFBCCB; --garis:#33445F;
+    --tinta:#E6EDF5; --tinta-bg:#2A5A8F; --tinta-bor:#7DD3FC;
+    --biru-radar:#7DD3FC; --bata:#FDA4AF; --emas-teks:#FBBF24; --biru-lembut:#1B3A5C;
+    color-scheme: dark;
+  }
+}
+html[data-tema="gelap"] {
+  --kertas:#0B1220; --kartu:#121D31; --lembut:#18263D; --lembut-2:#22334F;
+  --teks:#E6EDF5; --teks-2:#AFBCCB; --garis:#33445F;
+  --tinta:#E6EDF5; --tinta-bg:#2A5A8F; --tinta-bor:#7DD3FC;
+  --biru-radar:#7DD3FC; --bata:#FDA4AF; --emas-teks:#FBBF24; --biru-lembut:#1B3A5C;
+  color-scheme: dark;
+}
+
+@media screen and (prefers-color-scheme: dark) {
+  html:not([data-tema="terang"]) .logo { background:#fff; border-radius:12px; padding:4px 10px; }
+}
+html[data-tema="gelap"] .logo { background:#fff; border-radius:12px; padding:4px 10px; }
+
+@media screen and (prefers-color-scheme: dark) {
+  html:not([data-tema="terang"]) :is(.b.ok,.b.er,.b.wa,.b.in,.tag-ok,.tag-wr,.ban,.peringatan) { color:#0F172A; }
+  html:not([data-tema="terang"]) .m input, html:not([data-tema="terang"]) .m select, html:not([data-tema="terang"]) .m textarea { background:var(--kartu); color:var(--teks); border-color:var(--garis); }
+}
+html[data-tema="gelap"] :is(.b.ok,.b.er,.b.wa,.b.in,.tag-ok,.tag-wr,.ban,.peringatan) { color:#0F172A; }
+html[data-tema="gelap"] .m input, html[data-tema="gelap"] .m select, html[data-tema="gelap"] .m textarea { background:var(--kartu); color:var(--teks); border-color:var(--garis); }
+
+@media screen and (prefers-color-scheme: dark) {
+  html:not([data-tema="terang"]) .lencana, html:not([data-tema="terang"]) [style*="background:var(--bata)"] { color:#0B1220!important; }
+}
+html[data-tema="gelap"] .lencana, html[data-tema="gelap"] [style*="background:var(--bata)"] { color:#0B1220!important; }
+
+@media screen and (prefers-color-scheme: dark) {
+  html:not([data-tema="terang"]) #stamp { color:var(--bata)!important; border-color:var(--bata)!important; }
+}
+html[data-tema="gelap"] #stamp { color:var(--bata)!important; border-color:var(--bata)!important; }
+
+@media screen and (prefers-color-scheme: dark) {
+  html.kontras:not([data-tema="terang"]) { --teks:#FFFFFF; --teks-2:#E2E8F0; --garis:#94A3B8; --biru-radar:#7DD3FC; --emas-teks:#FBBF24; }
+  html.kontras:not([data-tema="terang"]) :is(.tag,.tab) { color:#fff; }
+}
+html.kontras[data-tema="gelap"] { --teks:#FFFFFF; --teks-2:#E2E8F0; --garis:#94A3B8; --biru-radar:#7DD3FC; --emas-teks:#FBBF24; }
+html.kontras[data-tema="gelap"] :is(.tag,.tab) { color:#fff; }

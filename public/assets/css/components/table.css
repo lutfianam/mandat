@@ -1,0 +1,8 @@
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:12px;border-bottom:1px solid var(--garis);font-size:15px}
+@media(max-width:760px){
+.rt thead{display:none}
+.rt tr{display:block;border:1px solid var(--garis);border-radius:12px;margin-bottom:12px;padding:6px 0}
+.rt td{display:flex;justify-content:space-between;gap:12px;border:0;padding:6px 14px}
+.rt td:before{content:attr(data-l);font-weight:700;color:var(--teks-2)}
+}

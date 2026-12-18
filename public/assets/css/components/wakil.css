@@ -1,0 +1,15 @@
+.foto{display:block;object-fit:cover;background:var(--lembut-2);border:1px solid var(--garis)}
+.foto-besar{width:100%;aspect-ratio:3/4;border-radius:16px;cursor:zoom-in}
+.foto-sedang{width:84px;height:112px;border-radius:12px;flex:none}
+.foto-kecil{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid #fff;background:var(--lembut-2);box-shadow:0 0 0 1px var(--garis)}
+.foto-strip{display:flex;margin:12px 0 0}
+.foto-strip .foto-kecil+.foto-kecil{margin-left:-10px}
+.wk{display:flex;gap:14px;align-items:flex-start;margin:0 0 14px}
+.wk p{margin:0}
+.profil{display:grid;grid-template-columns:240px 1fr;gap:28px;align-items:start}
+@media(max-width:760px){.profil{grid-template-columns:1fr}.profil .foto-besar{max-width:280px}}
+.reses{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px}
+.reses li{border-left:4px solid var(--biru-radar);background:var(--lembut);border-radius:6px;padding:8px 12px}
+.rs-baris{display:grid;grid-template-columns:1fr 1fr 2fr auto;gap:10px;align-items:end;margin-top:10px;padding:12px;border:1px solid var(--garis);border-radius:12px;background:var(--lembut)}
+.rs-baris label{margin:0 0 4px;font-size:14px}
+@media(max-width:760px){.rs-baris{grid-template-columns:1fr}}
